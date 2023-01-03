@@ -1,8 +1,28 @@
 ## Schedule
+
+**SIGN UP FOR PRESENTING [HERE](https://docs.google.com/spreadsheets/d/1YCa8y4ibSESNYRBMvDy_GYft5mHptG75a8nhYz2I9N4/edit?usp=sharing).**
  
 ### Spring 2023
 - Location: KACB 3402
 - Time: Friday 1:30-2:30PM
+
+| Date | Presenter | Paper/Topic | Presentation slides link |
+| --- | ----------- | ----------- | ----------- |
+| 1/20/2023 | NA | NA | NA |
+| 1/27/2023 | NA | NA | NA |
+| 2/3/2023 | NA | NA | NA |
+| 2/10/2023 | NA | NA | NA |
+| 2/17/2023 | NA | NA | NA |
+| 2/24/2023 | NA | NA | NA |
+| 3/3/2023 | NA | NA | NA |
+| 3/10/2023 | NA | NA | NA |
+| 3/17/2023 | NA | NA | NA |
+| 3/24/2023 | Spring Break | NA | NA |
+| 3/31/2023 | NA | NA | NA |
+| 4/7/2023 | NA | NA | NA |
+| 4/14/2023 | NA | NA | NA |
+| 4/21/2023 | NA | NA | NA |
+| 4/28/2023 | NA | NA | NA |
 
 
 ### Fall 2022
@@ -10,6 +30,6 @@
 - Time: Friday 1:30-2:30PM
 
 | Date | Presenter | Paper/Topic |
-| --- | ----------- |----------- |
-| 11/11 | Peng Li | Research in progress |
-| 12/2 | Xinyu Liu  | Automatic Detection of Performance Bugs in Database Systems using Equivalent Queries |
+| --- | ----------- | ----------- |
+| 11/11/2022 | [Peng Li](https://sites.cc.gatech.edu/~pli88/) | Research in progress |
+| 12/2/2022 | [Xinyu Liu](https://www.cc.gatech.edu/grads/x/xliu744/) | [Automatic Detection of Performance Bugs in Database Systems using Equivalent Queries](https://dl.acm.org/doi/abs/10.1145/3510003.3510093) |
