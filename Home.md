@@ -8,19 +8,12 @@
 
 | Date | Presenter | Paper/Topic | Presentation slides link |
 | --- | ----------- | ----------- | ----------- |
-| 1/20/2023 | NA | NA | NA |
 | 1/27/2023 | NA | NA | NA |
-| 2/3/2023 | NA | NA | NA |
 | 2/10/2023 | NA | NA | NA |
-| 2/17/2023 | NA | NA | NA |
 | 2/24/2023 | NA | NA | NA |
-| 3/3/2023 | NA | NA | NA |
 | 3/10/2023 | NA | NA | NA |
-| 3/17/2023 | NA | NA | NA |
 | 3/24/2023 | Spring Break | NA | NA |
-| 3/31/2023 | NA | NA | NA |
 | 4/7/2023 | NA | NA | NA |
-| 4/14/2023 | NA | NA | NA |
 | 4/21/2023 | NA | NA | NA |
 | 4/28/2023 | NA | NA | NA |
 
