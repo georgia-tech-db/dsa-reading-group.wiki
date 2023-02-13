@@ -9,8 +9,8 @@
 | Date | Presenter | Paper/Topic | Presentation slides link |
 | --- | ----------- | ----------- | ----------- |
 | 1/27/2023 | [Rajveer Bachkaniwala](https://www.rajveerbachkaniwala.com/) | [tf.data: a machine learning data processing framework](https://dl.acm.org/doi/abs/10.14778/3476311.3476374) | [Slides](https://docs.google.com/presentation/d/1mKKjdf53t_TG-mqFeS3nEIm5-Fa-7RIiw_3-vwgTo3o/edit?usp=sharing) |
-| 2/10/2023 | [Huayi Wang](https://why1221.github.io/) | [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://ieeexplore.ieee.org/document/8681160) | NA |
-| 2/24/2023 | NA | NA | NA |
+| 2/10/2023 | [Huayi Wang](https://why1221.github.io/) | [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://ieeexplore.ieee.org/document/8681160) | [Slides](https://docs.google.com/presentation/d/1Fs9rC6lXJfVDt3Mo6UqkB-mfLjg7ydbI/edit#slide=id.p1) |
+| 2/24/2023 | [Jingfan Meng](https://www.cc.gatech.edu/grads/j/jmeng40/) | [Efficient Range-Summability of Ideally IID Random Variables](https://arxiv.org/abs/2110.07753) | NA |
 | 3/10/2023 | NA | NA | NA |
 | 3/24/2023 | Spring Break | NA | NA |
 | 3/31/2023 | NA | NA | NA |
