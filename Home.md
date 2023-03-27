@@ -13,7 +13,7 @@
 | 2/24/2023 | [Jingfan Meng](https://www.cc.gatech.edu/grads/j/jmeng40/) | [Efficient Range-Summability of Ideally IID Random Variables](https://arxiv.org/abs/2110.07753) | [Slides](https://gtvault-my.sharepoint.com/:p:/g/personal/jmeng40_gatech_edu/Ee3CBBlTMRBGvrh2_HfNAKMB0OhLvutYDlkv97oYi-k7SA?e=903GHz) |
 | 3/10/2023 | [Prof. Jun Xu](https://www.cc.gatech.edu/home/jx/) | From Error-Estimating Codes to Approximate Nearest Neighbors Search (ANNS):  A Networking Researcher's Unusual Journey into Database Research | TBD |
 | 3/24/2023 | Spring Break | NA | NA |
-| 3/31/2023 | NA | NA | NA |
+| 3/31/2023 | [Gaurav T Kakkar](https://gaurav274.github.io/) | Adaptive Query Processing and its Application in VDBMS | NA |
 | 4/14/2023 | NA | NA | NA |
 | 4/21/2023 | NA | NA | NA |
 
