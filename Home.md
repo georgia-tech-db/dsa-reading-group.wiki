@@ -14,8 +14,8 @@
 | 3/10/2023 | [Prof. Jun Xu](https://www.cc.gatech.edu/home/jx/) | From Error-Estimating Codes to Approximate Nearest Neighbors Search (ANNS):  A Networking Researcher's Unusual Journey into Database Research | TBD |
 | 3/24/2023 | Spring Break | NA | NA |
 | 3/31/2023 | [Gaurav T Kakkar](https://gaurav274.github.io/) | Adaptive Query Processing and its Application in VDBMS | NA |
-| 4/14/2023 | NA | NA | NA |
-| 4/21/2023 | NA | NA | NA |
+| 4/14/2023 | [Renzhi Wu](https://wurenzhi.github.io/) | [Learning Hyper Label Model for Programmatic Weak Supervision](https://arxiv.org/pdf/2207.13545.pdf) | [Slides](https://docs.google.com/presentation/u/0/d/1EmFsrtc1b05GCOPBF7bW5cK1Sj4iTydmrC7yug1hFls/edit) |
+| 4/21/2023 | [Kamal Karlapalem (Guest speaker)](https://www.iiit.ac.in/people/faculty/kamal/) | "Redesign of Distributed Relational Databases” Perspectives after Thirty Years | NA |
 
 
 ### Fall 2022
