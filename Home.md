@@ -2,6 +2,20 @@
 
 **SIGN UP FOR PRESENTING [HERE](https://docs.google.com/spreadsheets/d/1YCa8y4ibSESNYRBMvDy_GYft5mHptG75a8nhYz2I9N4/edit?usp=sharing).**
  
+### Fall 2023
+- Location: KACB 3216
+- Time: Friday 2:00-3:00PM
+
+| Date | Presenter | Paper/Topic | Presentation slides link |
+| --- | ----------- | ----------- | ----------- |
+| 9/22/2023 |            |             |             |
+| 10/06/2023|            |             |             |
+| 10/20/2023|            |             |             |
+| 11/03/2023|            |             |             |
+| 11/17/2023|            |             |             |
+| 12/01/2023|            |             |             |
+
+
 ### Spring 2023
 - Location: KACB 3402
 - Time: Friday 1:30-2:30PM
