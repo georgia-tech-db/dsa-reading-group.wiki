@@ -8,7 +8,7 @@
 
 | Date | Presenter | Paper/Topic | Presentation slides link |
 | --- | ----------- | ----------- | ----------- |
-| 9/22/2023 |            |             |             |
+| 9/22/2023 |  [Peter Kraft](https://petereliaskraft.net/)          |   [Epoxy: ACID Transactions Across Diverse Data Stores](https://petereliaskraft.net/res/p2732-kraft.pdf)         |             |
 | 10/06/2023|            |             |             |
 | 10/20/2023|            |             |             |
 | 11/03/2023|            |             |             |
