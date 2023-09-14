@@ -9,11 +9,7 @@
 | Date | Presenter | Paper/Topic | Presentation slides link |
 | --- | ----------- | ----------- | ----------- |
 | 9/22/2023 |  [Dr. Peter Kraft](https://petereliaskraft.net/)          |   [Epoxy: ACID Transactions Across Diverse Data Stores](https://petereliaskraft.net/res/p2732-kraft.pdf)         |             |
-| 10/06/2023|            |             |             |
-| 10/20/2023|            |             |             |
-| 11/03/2023|            |             |             |
-| 11/17/2023|            |             |             |
-| 12/01/2023|            |             |             |
+| 10/20/2023|  [Prof. Prashant Pandey](https://prashantpandey.github.io/)          |   [BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees](https://prashantpandey.github.io/uploads/vldb23-btree.pdf)          |             |
 
 
 ### Spring 2023
