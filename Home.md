@@ -9,7 +9,7 @@
 | Date | Presenter | Paper/Topic | Presentation slides link |
 | --- | ----------- | ----------- | ----------- |
 | 9/22/2023 |  [Dr. Peter Kraft](https://petereliaskraft.net/)          |   [Epoxy: ACID Transactions Across Diverse Data Stores](https://petereliaskraft.net/res/p2732-kraft.pdf)         |             |
-| 10/27/2023|  [Prof. Prashant Pandey](https://prashantpandey.github.io/)          |   [BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees](https://prashantpandey.github.io/uploads/vldb23-btree.pdf)          |             |
+| 10/27/2023|  [Dr. Prashant Pandey](https://prashantpandey.github.io/)          |   [BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees](https://prashantpandey.github.io/uploads/vldb23-btree.pdf)          |             |
 
 
 ### Spring 2023
@@ -25,7 +25,7 @@
 | 3/24/2023 | Spring Break | NA | NA |
 | 3/31/2023 | [Gaurav T Kakkar](https://gaurav274.github.io/) | Adaptive Query Processing and its Application in VDBMS | NA |
 | 4/21/2023 | [Renzhi Wu](https://wurenzhi.github.io/) | [Learning Hyper Label Model for Programmatic Weak Supervision](https://arxiv.org/pdf/2207.13545.pdf) | [Slides](https://docs.google.com/presentation/u/0/d/1EmFsrtc1b05GCOPBF7bW5cK1Sj4iTydmrC7yug1hFls/edit) |
-| 4/28/2023 | [Prof. Kamal Karlapalem (Guest speaker)](https://www.iiit.ac.in/people/faculty/kamal/) | "Redesign of Distributed Relational Databases” Perspectives after Thirty Years | [Slides](https://github.com/georgia-tech-db/dsa-reading-group/blob/master/slides-sp23/30Perspectives.pptx) + [Recording](https://mediaspace.gatech.edu/media/Dr.+Kamal+Karlapalem%27s+talk+/1_ukxxv5fg)|
+| 4/28/2023 | [Dr. Kamal Karlapalem (Guest speaker)](https://www.iiit.ac.in/people/faculty/kamal/) | "Redesign of Distributed Relational Databases” Perspectives after Thirty Years | [Slides](https://github.com/georgia-tech-db/dsa-reading-group/blob/master/slides-sp23/30Perspectives.pptx) + [Recording](https://mediaspace.gatech.edu/media/Dr.+Kamal+Karlapalem%27s+talk+/1_ukxxv5fg)|
 
 
 ### Fall 2022
