@@ -10,7 +10,7 @@
 | --- | ----------- | ----------- | ----------- |
 | 9/22/2023 |  [Dr. Peter Kraft](https://petereliaskraft.net/)          |   [Epoxy: ACID Transactions Across Diverse Data Stores](https://petereliaskraft.net/res/p2732-kraft.pdf)         |             |
 | 11/17/2023|  [Dr. Prashant Pandey](https://prashantpandey.github.io/)          |   [BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees](https://prashantpandey.github.io/uploads/vldb23-btree.pdf)          |    [Slides](https://github.com/georgia-tech-db/dsa-reading-group/blob/master/bptree.pdf)         |
-| 12/01/2023|  [Dr. Josh Kimball](https://www.linkedin.com/in/joshuamkimball)          |   Research at Dolby Laboratories - Where Art and Technology Intersect        |        |
+| 12/08/2023|  [Dr. Josh Kimball](https://www.linkedin.com/in/joshuamkimball)          |   Research at Dolby Laboratories - Where Art and Technology Intersect        |        |
 
 ### Spring 2023
 - Location: KACB 3402
