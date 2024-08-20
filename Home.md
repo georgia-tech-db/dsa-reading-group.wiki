@@ -1,7 +1,16 @@
 ## Schedule
 
 **SIGN UP FOR PRESENTING [HERE](https://docs.google.com/spreadsheets/d/1YCa8y4ibSESNYRBMvDy_GYft5mHptG75a8nhYz2I9N4/edit?usp=sharing).**
- 
+
+### Fall 2024
+- Location: KACB 3100
+- Time: Thursday 11:00-12:00PM
+
+| Date | Presenter | Paper/Topic | Presentation slides link |
+| --- | ----------- | ----------- | ----------- |
+| 09/05/2024 |   Rajveer Bachkaniwala   |  Practice talk   |             |
+| 09/19/2024 |  Prof. Steve Mussmann    |   |             |
+
 ### Fall 2023
 - Location: KACB 3216
 - Time: Friday 2:00-3:00PM
