@@ -8,7 +8,7 @@
 
 | Date | Presenter | Paper/Topic | Presentation slides link |
 | --- | ----------- | ----------- | ----------- |
-| 09/05/2024 |   Rajveer Bachkaniwala   |  Practice talk   |             |
+| 09/05/2024 |   Rajveer Bachkaniwala   |  Practice talk (IISWC'24) - [Lotus: Characterization of Machine Learning Preprocessing Pipelines via Framework and Hardware Profiling](https://iiswc.org/iiswc2024/program.html)   |             |
 | 09/19/2024 |  Prof. Steve Mussmann    |   |             |
 
 ### Fall 2023
