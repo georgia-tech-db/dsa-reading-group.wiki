@@ -1,4 +1,4 @@
-## Schedule
+## Data Systems and Analytics (DSA) reading group Schedule
 
 **SIGN UP FOR PRESENTING [HERE](https://docs.google.com/spreadsheets/d/1YCa8y4ibSESNYRBMvDy_GYft5mHptG75a8nhYz2I9N4/edit?usp=sharing).**
 
