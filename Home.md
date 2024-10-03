@@ -10,6 +10,8 @@
 | --- | ----------- | ----------- | ----------- |
 | 09/05/2024 |   [Rajveer Bachkaniwala](https://www.rajveerbachkaniwala.com/)   |  Practice talk (IISWC'24) - [Lotus: Characterization of Machine Learning Preprocessing Pipelines via Framework and Hardware Profiling](https://iiswc.org/iiswc2024/program.html)   |    [Slides from practice](https://docs.google.com/presentation/d/1RcO9zUNHahHYHg5cjIAs7qHQxbzbHS_yFI1hXRXMIg0/edit?usp=sharing)         |
 | 09/19/2024 |  [Prof. Steve Mussmann](https://steve.mussmann.us/)    | Ask me anything (AMA)  |             |
+| 10/3/2024 |  5min update from PhD students    | Feedback from group on projects/ideas  |             |
+| 10/17/2024 |  5min update from PhD students   | Feedback from group on projects/ideas  |             |
 
 ### Fall 2023
 - Location: KACB 3216
