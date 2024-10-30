@@ -2,6 +2,8 @@
 
 **SIGN UP FOR PRESENTING [HERE](https://docs.google.com/spreadsheets/d/1YCa8y4ibSESNYRBMvDy_GYft5mHptG75a8nhYz2I9N4/edit?usp=sharing).**
 
+If you are interested in giving a talk, reach out to krong @ gatech . edu
+
 ### Fall 2024
 - Location: KACB 3100
 - Time: Thursday 11:00-12:00PM
