@@ -12,11 +12,11 @@ If you are interested in giving a talk, reach out to krong @ gatech . edu
 | --- | ----------- | ----------- | ----------- |
 | 02/05/2026 | | CIDR Reading | [slides](https://docs.google.com/presentation/d/1XTyZJ7OKB6TmtGpkypBFLSIAGOHl6xqB7zDXf6WembA/edit?usp=sharing) |
 | 02/19/2026 | | CIDR Reading | [slides](https://docs.google.com/presentation/d/1XTyZJ7OKB6TmtGpkypBFLSIAGOHl6xqB7zDXf6WembA/edit?usp=sharing) 
-| 03/05/2026 | |  |  
-| 03/19/2026 | |  | 
-| 04/02/2026 | |  | 
-| 04/16/2026 | |  | 
-| 04/30/2026 | |  | 
+| 03/05/2026 | |  | | 
+| 03/19/2026 | |  | |
+| 04/02/2026 | |  | |
+| 04/16/2026 | |  | |
+| 04/30/2026 | |  | |
 
 
 ### Fall 2024
