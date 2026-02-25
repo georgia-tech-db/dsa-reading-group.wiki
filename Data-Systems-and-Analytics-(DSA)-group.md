@@ -4,6 +4,20 @@
 
 If you are interested in giving a talk, reach out to krong @ gatech . edu
 
+### Spring 2026
+- Location: KACB 3100
+- Time: Thursday 2:00-3:00PM
+| Date | Presenter | Paper/Topic | Presentation slides link |
+| --- | ----------- | ----------- | ----------- |
+| 02/05/2026 | | CIDR Reading | [slides](https://docs.google.com/presentation/d/1XTyZJ7OKB6TmtGpkypBFLSIAGOHl6xqB7zDXf6WembA/edit?usp=sharing) |
+| 02/19/2026 | | CIDR Reading | [slides](https://docs.google.com/presentation/d/1XTyZJ7OKB6TmtGpkypBFLSIAGOHl6xqB7zDXf6WembA/edit?usp=sharing) 
+| 03/05/2026 | |  |  
+| 03/19/2026 | |  | 
+| 04/02/2026 | |  | 
+| 04/16/2026 | |  | 
+| 04/30/2026 | |  | 
+
+
 ### Fall 2024
 - Location: KACB 3100
 - Time: Thursday 11:00-12:00PM
